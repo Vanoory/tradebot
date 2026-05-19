@@ -1,0 +1,7 @@
+.env
+trade_log.csv
+error.log
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
